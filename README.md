@@ -4,7 +4,7 @@ Professional portfolio website showcasing Full Stack Development and Mobile App 
 
 ## 🚀 Live Demo
 
-[View Portfolio](https://aditya-pandey-portfolio.vercel.app)
+[View Portfolio](https://adityaportfolio-pifj.vercel.app/)
 
 ## 👨‍💻 About
 
