@@ -1,14 +1,14 @@
 # Aditya Pandey - Portfolio
 
-Professional portfolio website showcasing Full Stack Development and Mobile App Engineering expertise.
+Professional portfolio website showcasing Mobile App Development (Flutter) and Software Engineering expertise.
 
 ## 🚀 Live Demo
 
-[View Portfolio](https://aditya-pandey-portfolio.vercel.app)
+[View Portfolio](https://adityaportfolio-pifj.vercel.app/)
 
 ## 👨‍💻 About
 
-**Aditya Pandey** - Full Stack Developer & Mobile App Engineer with 2+ years of experience in Flutter, Node.js, AWS, and backend technologies.
+**Aditya Pandey** - Mobile App Developer (Flutter) with 3+ years of experience engineering production Flutter applications for Android & iOS across e-commerce, AI, travel, logistics, and business platforms.
 
 ## 🛠️ Technologies
 
