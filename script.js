@@ -364,7 +364,7 @@ const observer = new IntersectionObserver((entries) => {
 }, observerOptions);
 
 document.addEventListener('DOMContentLoaded', () => {
-    const animateElements = document.querySelectorAll('.project-card, .skill-category, .stat, .about-text, .about-image, .contact-item');
+    const animateElements = document.querySelectorAll('.project-card, .skill-category, .stat, .about-text, .about-image, .contact-item, .layer-card, .step-card, .standard-card, .arch-overview-card');
     
     animateElements.forEach((el, index) => {
         el.classList.add('animate-on-scroll');
@@ -398,7 +398,87 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+// Architecture Tabs Switcher
+document.addEventListener('DOMContentLoaded', () => {
+    const archTabs = document.querySelectorAll('.arch-tab-btn');
+    const archPanels = document.querySelectorAll('.arch-panel');
+
+    if (archTabs.length && archPanels.length) {
+        archTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const targetId = tab.getAttribute('data-tab');
+
+                // Update active tab buttons
+                archTabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                // Update active tab panels
+                archPanels.forEach(panel => {
+                    if (panel.getAttribute('id') === targetId) {
+                        panel.classList.add('active');
+                        // Trigger reflow for smooth fade-in
+                        panel.style.animation = 'none';
+                        panel.offsetHeight;
+                        panel.style.animation = 'fadeInPanel 0.45s ease-out forwards';
+                    } else {
+                        panel.classList.remove('active');
+                    }
+                });
+            });
+        });
+    }
+});
+
+// Dynamic Rotating Hero Subtitle Typing Effect
+document.addEventListener('DOMContentLoaded', () => {
+    const typedTextElement = document.getElementById('typed-text');
+    if (!typedTextElement) return;
+
+    const phrases = [
+        "Mobile App Developer (Flutter & React Native)",
+        "10+ Production Apps on Android & iOS",
+        "Clean Architecture & Scalable Systems",
+        "Stripe Tap to Pay & Geolocation Specialist",
+        "1000+ Production APIs Integrated"
+    ];
+
+    let phraseIndex = 0;
+    let charIndex = phrases[0].length; // start with first phrase already shown
+    let isDeleting = true; // wait then start deleting first phrase
+    let typeSpeed = 2600; // initial pause
+
+    function typeLoop() {
+        const currentPhrase = phrases[phraseIndex];
+
+        if (isDeleting) {
+            typedTextElement.textContent = currentPhrase.substring(0, charIndex - 1);
+            charIndex--;
+            typeSpeed = 30;
+        } else {
+            typedTextElement.textContent = currentPhrase.substring(0, charIndex + 1);
+            charIndex++;
+            typeSpeed = 70;
+        }
+
+        if (!isDeleting && charIndex === currentPhrase.length) {
+            // Finished typing phrase, hold for read
+            isDeleting = true;
+            typeSpeed = 2200;
+        } else if (isDeleting && charIndex === 0) {
+            // Finished deleting, move to next phrase
+            isDeleting = false;
+            phraseIndex = (phraseIndex + 1) % phrases.length;
+            typeSpeed = 400;
+        }
+
+        setTimeout(typeLoop, typeSpeed);
+    }
+
+    setTimeout(typeLoop, typeSpeed);
+});
+
 // Add loading animation
 window.addEventListener('load', () => {
     document.body.classList.add('loaded');
 });
+

@@ -29,8 +29,10 @@
                 <a href="#home" class="nav-link">Home</a>
                 <a href="#about" class="nav-link">About</a>
                 <a href="#skills" class="nav-link">Skills</a>
+                <a href="#architecture" class="nav-link">Architecture</a>
                 <a href="#projects" class="nav-link">10+ Apps</a>
                 <a href="#contact" class="nav-link">Contact</a>
+                <a href="Aditya_Resume.pdf" target="_blank" download="Aditya_Resume.pdf" class="nav-cv-btn"><i class="fas fa-file-pdf"></i> Resume / CV</a>
             </div>
             <div class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
                 <span class="bar"></span>
@@ -58,13 +60,16 @@
                 <h1 class="hero-title">
                     Hi, I'm <span class="highlight">Aditya Pandey</span>
                 </h1>
-                <h2 class="hero-subtitle">Mobile App Developer (Flutter & React Native)</h2>
+                <h2 class="hero-subtitle">
+                    <span id="typed-text">Mobile App Developer (Flutter & React Native)</span><span class="typing-cursor">|</span>
+                </h2>
                 <p class="hero-description">
                     Mobile App Developer with 3+ years of experience delivering <strong>10+ production-grade mobile applications</strong> across Android and iOS. 
                     Specialized in building scalable architectures (Clean Architecture, MVVM), high-performance cross-platform UIs in <strong>Flutter and React Native</strong>, 
                     and complex feature integrations including <strong>Stripe Tap to Pay, live geolocation & route optimization, real-time messaging, and in-app subscriptions</strong>.
                 </p>
                 <div class="hero-buttons">
+                    <a href="Aditya_Resume.pdf" download="Aditya_Resume.pdf" target="_blank" class="btn btn-resume"><i class="fas fa-file-arrow-down"></i> Download Resume / CV</a>
                     <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View 10+ Live Apps</a>
                     <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
                 </div>
@@ -328,6 +333,325 @@
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Architecture & Engineering Philosophy Section -->
+    <section id="architecture" class="architecture">
+        <div class="container">
+            <div class="architecture-header">
+                <div class="pill-badge tech-badge arch-pill-badge">
+                    <i class="fas fa-shield-halved"></i> Engineering Standards & System Design
+                </div>
+                <h2 class="section-title">Architecture & Engineering Philosophy</h2>
+                <p class="section-intro">
+                    Building mission-critical mobile systems that scale seamlessly, maintain 60 FPS jank-free rendering, survive offline interruptions, and ship through fully automated CI/CD release pipelines.
+                </p>
+            </div>
+
+            <!-- Architecture Navigation Tabs -->
+            <div class="arch-tabs">
+                <button class="arch-tab-btn active" data-tab="clean-arch">
+                    <i class="fas fa-layer-group"></i>
+                    <span>Clean Architecture Layers</span>
+                </button>
+                <button class="arch-tab-btn" data-tab="cicd-pipeline">
+                    <i class="fas fa-code-merge"></i>
+                    <span>CI/CD & Automated Release</span>
+                </button>
+                <button class="arch-tab-btn" data-tab="eng-standards">
+                    <i class="fas fa-gauge-high"></i>
+                    <span>Production Standards (60 FPS)</span>
+                </button>
+            </div>
+
+            <!-- Tab 1: Clean Architecture Layers -->
+            <div class="arch-panel active" id="clean-arch">
+                <div class="arch-overview-card">
+                    <div class="arch-badge"><i class="fas fa-cube"></i> Separation of Concerns & Dependency Inversion</div>
+                    <h3>Why Clean Architecture in Production?</h3>
+                    <p>
+                        In large-scale production mobile applications with 1000+ API endpoints and complex offline/online caching requirements, strictly decoupling UI from business rules and data sources is essential. The core Domain Layer has zero dependencies on Flutter or third-party SDKs, ensuring 100% testable logic, interchangeable data sources, and rapid UI redesigns without regressions.
+                    </p>
+                </div>
+
+                <div class="layers-grid">
+                    <!-- Layer 1: Presentation Layer -->
+                    <div class="layer-card presentation-layer">
+                        <div class="layer-top">
+                            <span class="layer-tag presentation-tag">UI & Interaction</span>
+                            <span class="layer-level">Layer 1</span>
+                        </div>
+                        <div class="layer-icon-box">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h4 class="layer-title">Presentation Layer (UI & State Machines)</h4>
+                        <p class="layer-desc">
+                            Responsible exclusively for pixel-perfect rendering, user interactions, and reactive state binding. No direct API or database calls ever touch this layer.
+                        </p>
+                        <div class="layer-details">
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> Technologies:</strong>
+                                <span>Flutter Widgets, React Native JSX, BLoC / Cubit, Riverpod, Provider</span>
+                            </div>
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> Responsibilities:</strong>
+                                <span>Declarative routing, theme management, user input validation, widget tree rebuild optimization with <code>const</code> & <code>RepaintBoundary</code>.</span>
+                            </div>
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> State Handling:</strong>
+                                <span>Unidirectional Data Flow (UDF): UI dispatches Events -> BLoC emits immutable States -> UI reacts with <code>BlocBuilder</code> / <code>BlocListener</code>.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Layer 2: Domain Layer -->
+                    <div class="layer-card domain-layer">
+                        <div class="layer-top">
+                            <span class="layer-tag domain-tag">The Core (Zero Deps)</span>
+                            <span class="layer-level">Layer 2</span>
+                        </div>
+                        <div class="layer-icon-box">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4 class="layer-title">Domain Layer (Pure Business Logic)</h4>
+                        <p class="layer-desc">
+                            The heart of the application containing pure enterprise business logic and rules. Independent of any UI framework, databases, or third-party SDKs.
+                        </p>
+                        <div class="layer-details">
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> Core Components:</strong>
+                                <span>Entities (immutable data models), Use Cases / Interactors, Value Objects, Failures & Exceptions.</span>
+                            </div>
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> Dependency Inversion:</strong>
+                                <span>Defines abstract Repository Interfaces (Contracts). The Domain never imports Data sources; Data sources implement Domain contracts.</span>
+                            </div>
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> Testability:</strong>
+                                <span>Enables rapid automated unit testing with 100% test coverage using standard Mockito/Mocktail without device emulators or framework mocks.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Layer 3: Data Layer -->
+                    <div class="layer-card data-layer">
+                        <div class="layer-top">
+                            <span class="layer-tag data-tag">Data Engine</span>
+                            <span class="layer-level">Layer 3</span>
+                        </div>
+                        <div class="layer-icon-box">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4 class="layer-title">Data Layer (Remote APIs & Local Cache)</h4>
+                        <p class="layer-desc">
+                            Executes concrete data retrieval, serialization, and persistence. Implements Domain repository contracts and coordinates remote vs. local cache synchronization.
+                        </p>
+                        <div class="layer-details">
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> Remote Sources:</strong>
+                                <span>Dio / Retrofit / Axios HTTP client with JWT interceptors, automatic exponential-backoff retries, and Stripe Tap to Pay SDK bindings.</span>
+                            </div>
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> Local Persistence:</strong>
+                                <span>SQLite / Drift, Hive, and Flutter Secure Storage (Keychain / EncryptedSharedPreferences) for offline-first reliability and credential encryption.</span>
+                            </div>
+                            <div class="layer-detail-item">
+                                <strong><i class="fas fa-check-circle"></i> DTO Mapping:</strong>
+                                <span>Data Transfer Objects (DTOs) with <code>freezed</code> & <code>json_serializable</code> sanitize and map raw JSON payloads to clean Domain Entities.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dependency Injection Banner -->
+                <div class="arch-di-banner">
+                    <div class="di-icon"><i class="fas fa-plug-circle-bolt"></i></div>
+                    <div class="di-content">
+                        <h4>Service Locator & Dependency Injection (GetIt & Injectable)</h4>
+                        <p>
+                            All use cases, repositories, and API clients are registered with loose coupling through <code>GetIt</code> and <code>Injectable</code>. This makes swapping staging mocks for production microservices or swapping SQLite for Hive instantaneous across environments without modifying UI or business logic.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: CI/CD Pipeline -->
+            <div class="arch-panel" id="cicd-pipeline">
+                <div class="arch-overview-card">
+                    <div class="arch-badge"><i class="fas fa-gears"></i> Continuous Integration & Automated Delivery</div>
+                    <h3>Automated Store Release Pipeline</h3>
+                    <p>
+                        Every pull request and release tag follows a zero-manual-error deployment pipeline. From automated linting and unit test validation to cryptographically signed builds, Fastlane distributions, and staged rollouts on the Google Play Store and Apple App Store.
+                    </p>
+                </div>
+
+                <div class="pipeline-flow">
+                    <!-- Step 1 -->
+                    <div class="pipeline-step">
+                        <div class="step-badge">01</div>
+                        <div class="step-card">
+                            <div class="step-header">
+                                <i class="fas fa-code-commit step-icon"></i>
+                                <h4>Git Push & Trigger</h4>
+                            </div>
+                            <p class="step-text">
+                                Commits to <code>feature/*</code>, <code>develop</code>, or <code>release/*</code> trigger automated GitHub Actions workflows. Enforces semantic commits and branch protection.
+                            </p>
+                            <div class="step-chips">
+                                <span class="step-chip">GitHub Actions</span>
+                                <span class="step-chip">Branch Rules</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="pipeline-step">
+                        <div class="step-badge">02</div>
+                        <div class="step-card">
+                            <div class="step-header">
+                                <i class="fas fa-vial-circle-check step-icon"></i>
+                                <h4>Quality Gates & Tests</h4>
+                            </div>
+                            <p class="step-text">
+                                Strict static analysis with <code>dart analyze --fatal-infos</code>, ESLint, and execution of comprehensive unit, BLoC, and widget test suites.
+                            </p>
+                            <div class="step-chips">
+                                <span class="step-chip">Dart Analyzer</span>
+                                <span class="step-chip">Unit & Widget Tests</span>
+                                <span class="step-chip">Coverage Gates</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="pipeline-step">
+                        <div class="step-badge">03</div>
+                        <div class="step-card">
+                            <div class="step-header">
+                                <i class="fas fa-lock step-icon"></i>
+                                <h4>Cryptographic Build</h4>
+                            </div>
+                            <p class="step-text">
+                                Keystore secrets & Apple Distribution Certificates decrypted on ephemeral runners. Builds Android App Bundles (<code>.aab</code>) and iOS <code>.ipa</code> with automated build version bumping.
+                            </p>
+                            <div class="step-chips">
+                                <span class="step-chip">Encrypted Keystore</span>
+                                <span class="step-chip">Fastlane Match</span>
+                                <span class="step-chip">AAB & IPA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="pipeline-step">
+                        <div class="step-badge">04</div>
+                        <div class="step-card">
+                            <div class="step-header">
+                                <i class="fas fa-paper-plane step-icon"></i>
+                                <h4>Beta Distribution</h4>
+                            </div>
+                            <p class="step-text">
+                                Fastlane automatically uploads release candidates to Firebase App Distribution, Google Play Internal Testing, and Apple TestFlight with auto-generated changelogs for QA sign-off.
+                            </p>
+                            <div class="step-chips">
+                                <span class="step-chip">Apple TestFlight</span>
+                                <span class="step-chip">Firebase App Distro</span>
+                                <span class="step-chip">Play Internal</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="pipeline-step">
+                        <div class="step-badge">05</div>
+                        <div class="step-card">
+                            <div class="step-header">
+                                <i class="fas fa-chart-line step-icon"></i>
+                                <h4>Phased Rollout & Monitoring</h4>
+                            </div>
+                            <p class="step-text">
+                                Staged rollout (10% -> 25% -> 50% -> 100%) on Google Play and Apple App Store. Real-time telemetry monitored via Sentry and Firebase Crashlytics with Slack alert hooks.
+                            </p>
+                            <div class="step-chips">
+                                <span class="step-chip">Staged Rollouts</span>
+                                <span class="step-chip">Sentry</span>
+                                <span class="step-chip">Crashlytics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 3: Production Engineering Standards -->
+            <div class="arch-panel" id="eng-standards">
+                <div class="arch-overview-card">
+                    <div class="arch-badge"><i class="fas fa-award"></i> The 4 Pillars of Production Reliability</div>
+                    <h3>Core Engineering Standards</h3>
+                    <p>
+                        High user ratings and retention require more than pretty screens. Every production application is engineered to meet strict performance budgets, military-grade security, and seamless offline fault tolerance.
+                    </p>
+                </div>
+
+                <div class="standards-grid">
+                    <!-- Standard 1 -->
+                    <div class="standard-card">
+                        <div class="standard-icon"><i class="fas fa-bolt"></i></div>
+                        <h4>60 FPS Jank-Free Rendering</h4>
+                        <p>
+                            Rigorous adherence to 16ms per-frame rendering budgets. Eliminating expensive widget rebuilds by strictly scoping state, applying <code>const</code> constructors, and isolating heavy animations with <code>RepaintBoundary</code>.
+                        </p>
+                        <ul class="standard-points">
+                            <li><i class="fas fa-check"></i> Profiled with Flutter DevTools CPU timeline & memory allocation</li>
+                            <li><i class="fas fa-check"></i> ListView lazy builders with estimated item extents</li>
+                            <li><i class="fas fa-check"></i> Heavy image caching with memory & disk cache size limits</li>
+                        </ul>
+                    </div>
+
+                    <!-- Standard 2 -->
+                    <div class="standard-card">
+                        <div class="standard-icon"><i class="fas fa-wifi"></i></div>
+                        <h4>Offline-First & Data Synchronization</h4>
+                        <p>
+                            Users frequently navigate subway tunnels, elevators, and low-connectivity environments. Apps stay fully responsive by operating against local SQLite/Drift databases with background sync queues.
+                        </p>
+                        <ul class="standard-points">
+                            <li><i class="fas fa-check"></i> Optimistic UI updates with instant user feedback</li>
+                            <li><i class="fas fa-check"></i> Background sync queue with idempotency keys</li>
+                            <li><i class="fas fa-check"></i> Exponential backoff retry logic on network recovery</li>
+                        </ul>
+                    </div>
+
+                    <!-- Standard 3 -->
+                    <div class="standard-card">
+                        <div class="standard-icon"><i class="fas fa-shield-virus"></i></div>
+                        <h4>Mobile Security & Compliance</h4>
+                        <p>
+                            Protecting financial transactions, Tap-to-Pay credentials, and personal chats with multi-layered client security protocols.
+                        </p>
+                        <ul class="standard-points">
+                            <li><i class="fas fa-check"></i> SSL / TLS Certificate Pinning to prevent MITM attacks</li>
+                            <li><i class="fas fa-check"></i> Hardware-backed encryption via iOS Keychain & Android KeyStore</li>
+                            <li><i class="fas fa-check"></i> ProGuard & R8 code obfuscation and root/jailbreak detection</li>
+                        </ul>
+                    </div>
+
+                    <!-- Standard 4 -->
+                    <div class="standard-card">
+                        <div class="standard-icon"><i class="fas fa-location-arrow"></i></div>
+                        <h4>Battery & Geolocation Optimization</h4>
+                        <p>
+                            For mobility and cab-dispatch applications, continuous GPS drains batteries rapidly if unmanaged. Implemented adaptive location throttling and geofencing.
+                        </p>
+                        <ul class="standard-points">
+                            <li><i class="fas fa-check"></i> Adaptive distance-filter & heading updates for driver tracking</li>
+                            <li><i class="fas fa-check"></i> Significant-change location listeners when app is backgrounded</li>
+                            <li><i class="fas fa-check"></i> Intelligent power-state awareness to prevent device overheating</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </section>
 

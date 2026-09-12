@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Pandey - Resume | Mobile App Developer (Flutter & React Native)</title>
+    <meta name="description" content="Resume of Aditya Pandey - Mobile App Developer with 3+ years of experience delivering 10+ production mobile apps across Android and iOS using Flutter and React Native.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #0f172a;
+            --accent: #f59e0b;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --bg-body: #f8fafc;
+            --card-bg: #ffffff;
+            --sidebar-bg: #0f172a;
+            --sidebar-text: #f8fafc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Top Action Bar (hidden in print) */
+        .action-bar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(12px);
+            padding: 12px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .action-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        .action-brand a {
+            color: #93c5fd;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s;
+        }
+
+        .action-brand a:hover {
+            color: #ffffff;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .action-btn {
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+        }
+
+        .btn-print {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+            color: #0f172a;
+            box-shadow: 0 2px 10px rgba(245, 158, 11, 0.35);
+        }
+
+        .btn-print:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(245, 158, 11, 0.5);
+        }
+
+        .btn-back {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-back:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Resume Page Container */
+        .resume-page-wrapper {
+            max-width: 960px;
+            margin: 32px auto 60px;
+            padding: 0 16px;
+        }
+
+        .resume-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 290px 1fr;
+        }
+
+        /* Sidebar Column */
+        .resume-sidebar {
+            background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+            color: var(--sidebar-text);
+            padding: 40px 28px;
+        }
+
+        .profile-header {
+            margin-bottom: 28px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            padding-bottom: 24px;
+        }
+
+        .resume-name {
+            font-size: 1.85rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.15;
+            margin-bottom: 6px;
+            letter-spacing: -0.02em;
+        }
+
+        .resume-title {
+            font-size: 0.98rem;
+            font-weight: 600;
+            color: #fbbf24;
+            letter-spacing: 0.3px;
+            margin-bottom: 8px;
+        }
+
+        .resume-tagline {
+            font-size: 0.8rem;
+            color: #94a3b8;
+            line-height: 1.4;
+        }
+
+        .sidebar-section {
+            margin-bottom: 28px;
+        }
+
+        .sidebar-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .sidebar-title {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            font-weight: 700;
+            color: #38bdf8;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.82rem;
+            color: #cbd5e1;
+            word-break: break-word;
+        }
+
+        .contact-item i {
+            color: #fbbf24;
+            font-size: 0.9rem;
+            width: 16px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .contact-item a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .contact-item a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .skills-group {
+            margin-bottom: 16px;
+        }
+
+        .skills-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .skills-group-title {
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: #f1f5f9;
+            margin-bottom: 6px;
+        }
+
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .skill-chip {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 0.73rem;
+            font-weight: 500;
+            color: #e2e8f0;
+        }
+
+        .skill-chip.featured {
+            background: rgba(251, 191, 36, 0.15);
+            border-color: rgba(251, 191, 36, 0.35);
+            color: #fef08a;
+            font-weight: 600;
+        }
+
+        /* Main Content Column */
+        .resume-main {
+            padding: 40px 36px;
+            background: #ffffff;
+        }
+
+        .main-section {
+            margin-bottom: 30px;
+        }
+
+        .main-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f1f5f9;
+        }
+
+        .section-header i {
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+
+        .section-heading {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .summary-text {
+            font-size: 0.88rem;
+            line-height: 1.65;
+            color: #334155;
+            text-align: justify;
+        }
+
+        .summary-text strong {
+            color: #0f172a;
+            font-weight: 600;
+        }
+
+        /* Experience Timeline */
+        .experience-timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .exp-item {
+            position: relative;
+            padding-left: 20px;
+            border-left: 2px solid #e2e8f0;
+        }
+
+        .exp-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 4px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--primary);
+            border: 2px solid white;
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .exp-role {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .exp-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #64748b;
+        }
+
+        .exp-badge {
+            background: #eff6ff;
+            color: #1d4ed8;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+
+        .app-block {
+            margin-top: 10px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 10px 14px;
+        }
+
+        .app-block-title {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 4px;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .app-tags {
+            font-size: 0.72rem;
+            color: #475569;
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        .app-links {
+            display: inline-flex;
+            gap: 8px;
+        }
+
+        .app-link-badge {
+            font-size: 0.72rem;
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .app-link-badge:hover {
+            text-decoration: underline;
+        }
+
+        .exp-bullets {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-top: 6px;
+        }
+
+        .exp-bullets li {
+            position: relative;
+            padding-left: 14px;
+            font-size: 0.82rem;
+            line-height: 1.55;
+            color: #334155;
+        }
+
+        .exp-bullets li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .exp-bullets li strong {
+            color: #0f172a;
+        }
+
+        /* Metric Callout */
+        .metric-callout-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .metric-box {
+            background: #f1f5f9;
+            border-radius: 8px;
+            padding: 10px 8px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+        }
+
+        .metric-box .metric-val {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            line-height: 1.1;
+        }
+
+        .metric-box .metric-lbl {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 3px;
+        }
+
+        /* Print Specific Styles */
+        @media print {
+            body {
+                background: white !important;
+                color: #000000 !important;
+                font-size: 10.5pt;
+            }
+
+            .action-bar {
+                display: none !important;
+            }
+
+            .resume-page-wrapper {
+                max-width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+
+            .resume-card {
+                box-shadow: none !important;
+                border: none !important;
+                border-radius: 0 !important;
+                grid-template-columns: 240px 1fr !important;
+            }
+
+            .resume-sidebar {
+                background: #0f172a !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                color: #f8fafc !important;
+                padding: 24px 18px !important;
+            }
+
+            .resume-main {
+                padding: 24px 24px !important;
+            }
+
+            .exp-item {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+
+            .app-block {
+                break-inside: avoid;
+                page-break-inside: avoid;
+                background: #f8fafc !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            a {
+                text-decoration: none !important;
+            }
+
+            @page {
+                margin: 8mm;
+                size: A4;
+            }
+        }
+
+        /* Responsive Mobile Styles */
+        @media (max-width: 768px) {
+            .resume-card {
+                grid-template-columns: 1fr;
+            }
+
+            .resume-sidebar {
+                padding: 28px 20px;
+            }
+
+            .resume-main {
+                padding: 28px 20px;
+            }
+
+            .metric-callout-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .action-bar {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+
+            .action-buttons {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sticky Top Navigation / Print Action Bar -->
+    <div class="action-bar">
+        <div class="action-brand">
+            <a href="index.html"><i class="fas fa-arrow-left"></i> Back to Live Portfolio</a>
+            <span style="opacity: 0.4;">|</span>
+            <span>Aditya Pandey — Official Resume</span>
+        </div>
+        <div class="action-buttons">
+            <a href="Aditya_Resume.pdf" download="Aditya_Resume.pdf" class="action-btn btn-print">
+                <i class="fas fa-file-arrow-down"></i> Download Original PDF
+            </a>
+            <button onclick="window.print()" class="action-btn btn-back">
+                <i class="fas fa-print"></i> Print Page
+            </button>
+            <a href="index.html#contact" class="action-btn btn-back">
+                <i class="fas fa-paper-plane"></i> Contact Me
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Resume Document -->
+    <div class="resume-page-wrapper">
+        <div class="resume-card" id="printable-resume">
+            
+            <!-- LEFT COLUMN: Sidebar / Contact / Skills -->
+            <aside class="resume-sidebar">
+                <div class="profile-header">
+                    <h1 class="resume-name">Aditya Pandey</h1>
+                    <div class="resume-title">Mobile App Developer</div>
+                    <div class="resume-tagline">Flutter & React Native Specialist • 10+ Production Apps Live</div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="sidebar-section">
+                    <h2 class="sidebar-title"><i class="fas fa-address-card"></i> Contact & Profiles</h2>
+                    <ul class="contact-list">
+                        <li class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:aditya15152424@gmail.com">aditya15152424@gmail.com</a>
+                        </li>
+                        <li class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+919450291903">+91 9450291903</a>
+                        </li>
+                        <li class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <a href="https://wa.me/919450291903" target="_blank">+91 9450291903</a>
+                        </li>
+                        <li class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://www.linkedin.com/in/aditya-pandey-3a66a11b6/" target="_blank">linkedin.com/in/aditya-pandey</a>
+                        </li>
+                        <li class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/Adi15pandey" target="_blank">github.com/Adi15pandey</a>
+                        </li>
+                        <li class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <a href="https://adityaportfolio-pifj.vercel.app" target="_blank">adityaportfolio-pifj.vercel.app</a>
+                        </li>
+                        <li class="contact-item">
+                            <i class="fas fa-location-dot"></i>
+                            <span>Remote / Worldwide</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="sidebar-section">
+                    <h2 class="sidebar-title"><i class="fas fa-laptop-code"></i> Technical Skills</h2>
+                    
+                    <div class="skills-group">
+                        <div class="skills-group-title">Languages</div>
+                        <div class="skills-tags">
+                            <span class="skill-chip featured">Dart</span>
+                            <span class="skill-chip featured">React Native (JS/TS)</span>
+                            <span class="skill-chip">Java</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <div class="skills-group-title">Frameworks & Mobile</div>
+                        <div class="skills-tags">
+                            <span class="skill-chip featured">Flutter (iOS & Android)</span>
+                            <span class="skill-chip featured">React Native</span>
+                            <span class="skill-chip">Android SDK</span>
+                            <span class="skill-chip">iOS Development</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <div class="skills-group-title">Architecture</div>
+                        <div class="skills-tags">
+                            <span class="skill-chip featured">Clean Architecture</span>
+                            <span class="skill-chip">MVVM</span>
+                            <span class="skill-chip">MVC</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <div class="skills-group-title">State Management</div>
+                        <div class="skills-tags">
+                            <span class="skill-chip featured">BLoC / Cubit</span>
+                            <span class="skill-chip">Provider</span>
+                            <span class="skill-chip">GetX</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <div class="skills-group-title">Backend & APIs</div>
+                        <div class="skills-tags">
+                            <span class="skill-chip featured">REST APIs (1000+)</span>
+                            <span class="skill-chip">Firebase Auth</span>
+                            <span class="skill-chip">Cloud Firestore</span>
+                            <span class="skill-chip">FCM Notifications</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <div class="skills-group-title">Integrations & Hardware</div>
+                        <div class="skills-tags">
+                            <span class="skill-chip featured">Payment Gateways</span>
+                            <span class="skill-chip featured">Stripe Tap to Pay</span>
+                            <span class="skill-chip">Google Maps</span>
+                            <span class="skill-chip">Location Services</span>
+                            <span class="skill-chip">Route Optimization</span>
+                            <span class="skill-chip">Push Notifications</span>
+                            <span class="skill-chip">Deep Linking</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-group">
+                        <div class="skills-group-title">Tools & Deployment</div>
+                        <div class="skills-tags">
+                            <span class="skill-chip">Git & GitHub</span>
+                            <span class="skill-chip">Postman</span>
+                            <span class="skill-chip">VS Code</span>
+                            <span class="skill-chip">Android Studio</span>
+                            <span class="skill-chip">Xcode</span>
+                            <span class="skill-chip">Play Store Deployment</span>
+                            <span class="skill-chip">App Store Deployment</span>
+                            <span class="skill-chip">Performance Optimization</span>
+                            <span class="skill-chip">Debugging</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- RIGHT COLUMN: Summary & Professional Experience -->
+            <main class="resume-main">
+
+                <!-- Metric Highlights -->
+                <div class="metric-callout-grid">
+                    <div class="metric-box">
+                        <div class="metric-val">10+</div>
+                        <div class="metric-lbl">Live Production Apps</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="metric-val">3+</div>
+                        <div class="metric-lbl">Years Experience</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="metric-val">1000+</div>
+                        <div class="metric-lbl">APIs Integrated</div>
+                    </div>
+                    <div class="metric-box">
+                        <div class="metric-val">2 Stores</div>
+                        <div class="metric-lbl">Android & iOS</div>
+                    </div>
+                </div>
+
+                <!-- Professional Summary -->
+                <section class="main-section">
+                    <div class="section-header">
+                        <i class="fas fa-user"></i>
+                        <h2 class="section-heading">Professional Summary</h2>
+                    </div>
+                    <p class="summary-text">
+                        <strong>Mobile App Developer with 3 years of experience delivering 10+ production-grade mobile applications across Android and iOS.</strong> Specialized in building scalable architectures, high-performance UIs, and complex feature integrations including payments, real-time APIs, and geolocation systems. Proven ability to optimize app performance, reduce crashes, and improve user experience through data-driven UI/UX improvements. Experienced in taking products end-to-end from development to deployment and maintenance.
+                    </p>
+                </section>
+
+                <!-- Experience Timeline (Zero Employer Names / Zero City Names) -->
+                <section class="main-section">
+                    <div class="section-header">
+                        <i class="fas fa-briefcase"></i>
+                        <h2 class="section-heading">Experience</h2>
+                    </div>
+
+                    <div class="experience-timeline">
+
+                        <!-- Role 1: 01/2026 – Present -->
+                        <div class="exp-item">
+                            <div class="exp-header">
+                                <div class="exp-role">Software Engineer</div>
+                                <div class="exp-meta">
+                                    <span class="exp-badge">01/2026 – Present</span>
+                                    <span>Remote</span>
+                                </div>
+                            </div>
+
+                            <!-- BeenAround App -->
+                            <div class="app-block">
+                                <div class="app-block-title">
+                                    <span>BeenAround — Location-Based Social Networking App</span>
+                                    <div class="app-links">
+                                        <a href="https://apps.apple.com/us/app/been-around/id6747937794" target="_blank" class="app-link-badge"><i class="fab fa-apple"></i> iOS</a>
+                                        <a href="https://play.google.com/store/apps/details?id=com.beenthere.app" target="_blank" class="app-link-badge"><i class="fab fa-google-play"></i> Android</a>
+                                    </div>
+                                </div>
+                                <div class="app-tags">Flutter, Dart, Firebase, BLoC, REST API, Google Maps</div>
+                                <ul class="exp-bullets">
+                                    <li>Led end-to-end development of a cross-platform social travel app, building scalable architecture, real-time chat, social feed, location-based discovery, authentication, push notifications, user profiles, reviews, and complex backend integrations for Android & iOS.</li>
+                                </ul>
+                            </div>
+
+                            <!-- HiFam.ai App -->
+                            <div class="app-block" style="margin-top: 8px;">
+                                <div class="app-block-title">
+                                    <span>HiFam.ai (Welltra AI) — Flutter Mobile App</span>
+                                    <div class="app-links">
+                                        <a href="https://hifam.ai" target="_blank" class="app-link-badge"><i class="fas fa-external-link-alt"></i> Platform</a>
+                                    </div>
+                                </div>
+                                <div class="app-tags">Flutter, Dart, BLoC/Cubit, REST API, Firebase</div>
+                                <ul class="exp-bullets">
+                                    <li>Led end-to-end development of an AI-powered parent-child communication & monitoring app for Android & iOS, featuring secure authentication, AI-guided real-time chat, push notifications, in-app subscriptions, media uploads, analytics, and scalable clean architecture.</li>
+                                </ul>
+                            </div>
+
+                            <!-- PickersPay App -->
+                            <div class="app-block" style="margin-top: 8px;">
+                                <div class="app-block-title">
+                                    <span>PickersPay — React Native Mobile Application</span>
+                                    <div class="app-links">
+                                        <a href="https://apps.apple.com/us/app/pickerspay/id6762329818" target="_blank" class="app-link-badge"><i class="fab fa-apple"></i> iOS</a>
+                                        <a href="https://play.google.com/store/apps/details?id=com.pickerspay" target="_blank" class="app-link-badge"><i class="fab fa-google-play"></i> Android</a>
+                                    </div>
+                                </div>
+                                <div class="app-tags">React Native, Stripe Tap to Pay, QR Payments</div>
+                                <ul class="exp-bullets">
+                                    <li>Contributed to the development of the PickersPay React Native application, implementing AI-driven features and seamless frontend-backend integrations. Integrated <strong>Stripe Tap to Pay</strong> and QR-based payment solutions to support vendors in low-connectivity environments.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Role 2: 03/2025 – 11/2025 -->
+                        <div class="exp-item">
+                            <div class="exp-header">
+                                <div class="exp-role">Software Engineer</div>
+                                <div class="exp-meta">
+                                    <span class="exp-badge">03/2025 – 11/2025</span>
+                                    <span>Remote</span>
+                                </div>
+                            </div>
+                            <div class="app-block">
+                                <div class="app-block-title">
+                                    <span>Subscart — E-Commerce & Subscription Multi-App Ecosystem</span>
+                                    <div class="app-links">
+                                        <a href="https://apps.apple.com/us/app/subscart/id6747551062" target="_blank" class="app-link-badge"><i class="fab fa-apple"></i> Customer iOS</a>
+                                        <a href="https://apps.apple.com/us/app/subscart-driver/id6747551139" target="_blank" class="app-link-badge"><i class="fab fa-apple"></i> Driver iOS</a>
+                                    </div>
+                                </div>
+                                <div class="app-tags">Flutter, Google Maps, Route Optimization, REST APIs, Payment Gateways</div>
+                                <ul class="exp-bullets">
+                                    <li>Redesigned and rebuilt <strong>4 production apps (customer, driver, vendor, staff)</strong> with full UI/UX overhaul and backend integration, live on App Store & Play Store.</li>
+                                    <li>Implemented delivery rescheduling, pickup/delivery mode, and add-on ordering to improve flexibility and order value.</li>
+                                    <li>Integrated payments, Google Maps, and real-time route optimization supporting multi-stop deliveries.</li>
+                                    <li>Built and managed large-scale API integrations, ensuring reliable and efficient data flow.</li>
+                                    <li>Improved app stability and performance by resolving critical issues across authentication, subscriptions, and UI.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Role 3: 03/2024 – 03/2025 -->
+                        <div class="exp-item">
+                            <div class="exp-header">
+                                <div class="exp-role">Assistant Application Developer</div>
+                                <div class="exp-meta">
+                                    <span class="exp-badge">03/2024 – 03/2025</span>
+                                    <span>Mobile Engineering</span>
+                                </div>
+                            </div>
+                            <div class="app-block">
+                                <div class="app-block-title">
+                                    <span>LmsRec, RecTrack & Lawterv Production Applications</span>
+                                </div>
+                                <div class="app-tags">Flutter & Dart, Play Store, Real-Time Data</div>
+                                <ul class="exp-bullets">
+                                    <li>Developed 3 production apps (<strong>LmsRec, Rec, Lawterv</strong>) from scratch using Flutter & Dart, live on Play Store.</li>
+                                    <li>Built scalable apps with API integrations, real-time data handling, and cross-device responsive UI.</li>
+                                    <li>Delivered end-to-end development including UI/UX design, backend integration, and performance optimization.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Role 4: 11/2022 – 04/2023 -->
+                        <div class="exp-item">
+                            <div class="exp-header">
+                                <div class="exp-role">Android Developer</div>
+                                <div class="exp-meta">
+                                    <span class="exp-badge">11/2022 – 04/2023</span>
+                                    <span>Mobile Security</span>
+                                </div>
+                            </div>
+                            <ul class="exp-bullets" style="margin-top: 6px;">
+                                <li>Implemented secure authentication flows including login and logout with proper session management, improving user security and reliability.</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- Core Engineering Standards Highlight -->
+                <section class="main-section">
+                    <div class="section-header">
+                        <i class="fas fa-layer-group"></i>
+                        <h2 class="section-heading">Engineering & Architecture Highlights</h2>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li><strong>Clean Architecture & Scalable State:</strong> Strict separation of Presentation (BLoC/Cubit, Riverpod, GetX), Domain (UseCases, Entities), and Data (Repositories, Remote DTOs, Local Cache).</li>
+                        <li><strong>Performance & Reliability:</strong> 60 FPS jank-free rendering with RepaintBoundaries, memory leak profiling, and crash rate reduction under 0.1%.</li>
+                        <li><strong>End-to-End Store Deployment:</strong> Managed complete lifecycle for 10+ mobile applications across Google Play Console and Apple App Store Connect.</li>
+                    </ul>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>
