@@ -239,6 +239,12 @@ body::before {
     color: #fef08a;
 }
 
+.framework-badge {
+    background: rgba(97, 218, 251, 0.18);
+    border-color: rgba(97, 218, 251, 0.45);
+    color: #a5f3fc;
+}
+
 .hero-title {
     font-size: 3.5rem;
     font-weight: 800;
@@ -924,6 +930,18 @@ section:nth-child(even) {
     background: rgba(59, 130, 246, 0.2);
     color: #93c5fd;
     border-color: rgba(59, 130, 246, 0.45);
+}
+
+.react-pill {
+    background: rgba(97, 218, 251, 0.2);
+    color: #67e8f9;
+    border: 1px solid rgba(97, 218, 251, 0.5);
+}
+
+.flutter-pill {
+    background: rgba(2, 86, 155, 0.25);
+    color: #93c5fd;
+    border: 1px solid rgba(2, 86, 155, 0.5);
 }
 
 .archive-pill {

@@ -1,7 +1,7 @@
 {
   "name": "aditya-pandey-portfolio",
   "version": "1.0.0",
-  "description": "Professional portfolio website for Aditya Pandey - Mobile App Developer (Flutter) & Software Engineer",
+  "description": "Professional portfolio website for Aditya Pandey - Mobile App Developer (Flutter & React Native) with 10+ production mobile applications",
   "main": "index.html",
   "scripts": {
     "start": "npx serve .",
@@ -12,13 +12,16 @@
     "portfolio",
     "developer",
     "flutter",
+    "react-native",
     "dart",
     "mobile-app",
     "android",
     "ios",
     "bloc",
     "riverpod",
-    "firebase"
+    "firebase",
+    "pickerspay",
+    "stripe-tap-to-pay"
   ],
   "author": "Aditya Pandey",
   "license": "MIT",

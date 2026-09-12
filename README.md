@@ -1,6 +1,6 @@
 # Aditya Pandey - Portfolio
 
-Professional portfolio website showcasing Mobile App Development (Flutter) and Software Engineering expertise.
+Professional portfolio website showcasing Mobile App Development (Flutter & React Native) with 10+ production mobile applications deployed across Android & iOS.
 
 ## 🚀 Live Demo
 
@@ -8,21 +8,32 @@ Professional portfolio website showcasing Mobile App Development (Flutter) and S
 
 ## 👨‍💻 About
 
-**Aditya Pandey** - Mobile App Developer (Flutter) with 3+ years of experience engineering production Flutter applications for Android & iOS across e-commerce, AI, travel, logistics, and business platforms.
+**Aditya Pandey** - Mobile App Developer with 3+ years of experience delivering 10+ production-grade mobile applications across Android and iOS using Flutter and React Native. Specialized in scalable architectures, high-performance UIs, Stripe Tap to Pay, live geolocation, route optimization, real-time messaging, and in-app subscriptions.
 
 ## 🛠️ Technologies
 
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Design**: Glassmorphism UI, Responsive Design, CSS Animations
-- **Icons**: Font Awesome
-- **Typography**: Google Fonts (Inter)
-- **Deployment**: Vercel
+- **Languages**: Dart, React Native (JavaScript / TypeScript), Java
+- **Frameworks**: Flutter, React Native
+- **Architecture**: Clean Architecture, MVVM, MVC
+- **State Management**: BLoC / Cubit, Riverpod, Provider, GetX
+- **Integrations**: Stripe Tap to Pay, QR Payments, Google Maps, Route Optimization, Deep Linking, Push Notifications
+- **Backend & Cloud**: REST APIs, Firebase (Auth, Firestore, FCM), AWS, Node.js
+- **Tools**: Android Studio, Xcode, VS Code, Git, GitHub
+- **Deployment**: Apple App Store, Google Play Store
 
-## 📱 Featured Projects
+## 📱 Featured Production Apps (10+ Deployed)
 
-- **SUBSCART - Complete App Suite**: Comprehensive subscription marketplace ecosystem with 4 interconnected mobile applications (Staff, Driver, Vendor, and Customer apps) with complete backend infrastructure
-- **100+ REST APIs Integrated** across various applications
-- **Advanced State Management** using Provider
+- **PickersPay**: Offline-resilient vendor payment app with Stripe Tap to Pay & QR payments (React Native - Live on App Store & Play Store)
+- **Welltra AI (HiFam.ai)**: AI-guided communication & monitoring app with in-app subscriptions (Flutter - Android & iOS)
+- **BeenAround**: Location-based social travel app with interactive Google Maps (Flutter - Live on App Store & Play Store)
+- **Subscart (4 Apps)**: Complete 4-app subscription commerce suite (Customer, Driver, Vendor, Staff) with route optimization (Flutter - Live on App Store & Play Store)
+- **Yatri Cabs**: On-demand car rental & outstation cab booking with live GPS tracking (Flutter - Live on App Store & Play Store)
+- **FamChat**: AI-powered social messenger with Firebase real-time sync (Flutter - Live on Play Store)
+- **OneConnectify**: Enterprise business networking platform (Flutter / Web)
+- **LmsRec**: Learning management mobile app with PDF generation & notifications (Flutter - Live on Play Store)
+- **Rectrack**: Real-time consignment and delivery tracking application (Flutter - Live on Play Store)
+- **Lawterv (ODR Sandhee)**: Online dispute resolution tracking platform with virtual hearings (Flutter)
+- **FinTech Security Engine**: Production biometric authentication and session lifecycle management framework
 
 ## 🎯 Key Features
 
