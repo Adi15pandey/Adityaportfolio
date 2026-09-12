@@ -17,7 +17,7 @@ Professional portfolio website showcasing Mobile App Development (Flutter & Reac
 - **Architecture**: Clean Architecture, MVVM, MVC
 - **State Management**: BLoC / Cubit, Riverpod, Provider, GetX
 - **Integrations**: Stripe Tap to Pay, QR Payments, Google Maps, Route Optimization, Deep Linking, Push Notifications
-- **Backend & Cloud**: REST APIs, Firebase (Auth, Firestore, FCM), AWS, Node.js
+- **Backend & Cloud**: REST APIs (1000+ Integrated), Firebase (Auth, Firestore, FCM), AWS, Node.js
 - **Tools**: Android Studio, Xcode, VS Code, Git, GitHub
 - **Deployment**: Apple App Store, Google Play Store
 
