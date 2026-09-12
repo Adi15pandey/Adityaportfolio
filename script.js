@@ -204,17 +204,18 @@ if (contactForm) {
                 // FormSubmit initial activation link notice
                 if (formStatus) {
                     formStatus.className = 'form-submit-status success';
+                    const mailtoFallback = `mailto:aditya15152424@gmail.com?subject=${encodeURIComponent('Requirement: ' + inquiryType + ' - ' + name)}&body=${encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nPhone: ' + phone + '\nInquiry Type: ' + inquiryType + '\nBudget: ' + budget + '\n\nRequirements:\n' + message)}`;
                     formStatus.innerHTML = `
-                        <i class="fas fa-info-circle fa-2x" style="color: #60a5fa; flex-shrink: 0;"></i>
+                        <i class="fas fa-check-circle fa-2x" style="color: #34d399; flex-shrink: 0;"></i>
                         <div>
-                            <strong>Form Submitted!</strong><br>
-                            An initial activation link was sent to <code>aditya15152424@gmail.com</code>. Once confirmed, all submissions arrive in your inbox automatically!
+                            <strong>Form Submitted to FormSubmit!</strong><br>
+                            FormSubmit sent an activation email to <code>aditya15152424@gmail.com</code>. Open the <strong>newest/latest</strong> email to activate instant forwarding.<br>
+                            <span style="display:inline-block; margin-top: 8px;">You can also deliver directly right now: <a href="${mailtoFallback}" style="color:#fbbf24; text-decoration: underline; font-weight:700;">Open in Email App</a> or <a href="https://wa.me/919450291903" target="_blank" style="color:#34d399; text-decoration: underline; font-weight:700;">Send via WhatsApp</a>.</span>
                         </div>
                     `;
                     formStatus.style.display = 'flex';
                 }
-                showNotification('Submission sent! Please check aditya15152424@gmail.com to activate.', 'info');
-                contactForm.reset();
+                showNotification('Form submitted! You can also use the direct Email or WhatsApp buttons below.', 'success');
             } else {
                 throw new Error(data.message || 'Submission failed');
             }
@@ -227,8 +228,8 @@ if (contactForm) {
                 formStatus.innerHTML = `
                     <i class="fas fa-envelope-open-text fa-2x" style="color: #fbbf24; flex-shrink: 0;"></i>
                     <div>
-                        <strong>Alternative Send Options:</strong><br>
-                        Network blocked automated delivery. <a href="${mailtoUrl}" style="color: #fbbf24; text-decoration: underline; font-weight: 700;">Click here to send directly via Email</a>, or message Aditya on <a href="https://wa.me/919450291903" target="_blank" style="color: #34d399; text-decoration: underline; font-weight: 700;">WhatsApp (+91 9450291903)</a>.
+                        <strong>Direct Send Options:</strong><br>
+                        <a href="${mailtoUrl}" style="color: #fbbf24; text-decoration: underline; font-weight: 700;">Click here to send directly via Email</a>, or message Aditya on <a href="https://wa.me/919450291903" target="_blank" style="color: #34d399; text-decoration: underline; font-weight: 700;">WhatsApp (+91 9450291903)</a>.
                     </div>
                 `;
                 formStatus.style.display = 'flex';
@@ -240,6 +241,42 @@ if (contactForm) {
                 submitBtn.innerHTML = originalBtnHtml;
             }
         }
+    });
+}
+
+// Direct Email Client Handler
+const directEmailBtn = document.getElementById('direct-email-btn');
+if (directEmailBtn) {
+    directEmailBtn.addEventListener('click', () => {
+        const name = (document.getElementById('name')?.value || '').trim() || 'Client / Recruiter';
+        const email = (document.getElementById('email')?.value || '').trim() || 'Not provided';
+        const phone = (document.getElementById('phone')?.value || '').trim() || 'Not provided';
+        const inquiryType = document.getElementById('inquiry-type')?.value || 'Mobile App Development';
+        const budget = document.getElementById('budget')?.value || 'Not specified';
+        const subject = (document.getElementById('subject')?.value || '').trim() || `Inquiry: ${inquiryType} from ${name}`;
+        const message = (document.getElementById('message')?.value || '').trim() || 'Hi Aditya, I would like to discuss a Flutter development opportunity/project with you.';
+
+        const mailtoUrl = `mailto:aditya15152424@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+            `Hi Aditya,\n\nI would like to discuss the following project requirements:\n\n• Name/Company: ${name}\n• Email: ${email}\n• Phone/WhatsApp: ${phone}\n• Inquiry Type: ${inquiryType}\n• Budget/Role: ${budget}\n\nProject Requirements / Details:\n${message}\n\nLooking forward to speaking with you!`
+        )}`;
+
+        window.location.href = mailtoUrl;
+    });
+}
+
+// Direct WhatsApp Handler
+const directWhatsAppBtn = document.getElementById('direct-whatsapp-btn');
+if (directWhatsAppBtn) {
+    directWhatsAppBtn.addEventListener('click', () => {
+        const name = (document.getElementById('name')?.value || '').trim() || 'Client / Recruiter';
+        const email = (document.getElementById('email')?.value || '').trim() || 'Not provided';
+        const inquiryType = document.getElementById('inquiry-type')?.value || 'Mobile App Development';
+        const budget = document.getElementById('budget')?.value || 'Not specified';
+        const message = (document.getElementById('message')?.value || '').trim() || 'Hi Aditya, I saw your Flutter portfolio and want to discuss a project.';
+
+        const text = `Hi Aditya, I am reaching out from your portfolio website:\n\n*Name:* ${name}\n*Email:* ${email}\n*Inquiry:* ${inquiryType}\n*Budget:* ${budget}\n\n*Requirements:*\n${message}`;
+
+        window.open(`https://wa.me/919450291903?text=${encodeURIComponent(text)}`, '_blank');
     });
 }
 

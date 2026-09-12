@@ -1281,6 +1281,91 @@ section:nth-child(even) {
     transform: none !important;
 }
 
+.form-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 1.25rem 0 1rem;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.form-divider::before,
+.form-divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.form-divider span {
+    padding: 0 12px;
+}
+
+.form-actions-secondary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+@media (max-width: 600px) {
+    .form-actions-secondary {
+        grid-template-columns: 1fr;
+    }
+}
+
+.btn-mail-direct {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    padding: 11px 16px;
+    width: 100%;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.btn-mail-direct:hover {
+    background: rgba(255, 255, 255, 0.22);
+    border-color: #fbbf24;
+    color: #fbbf24;
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    padding: 11px 16px;
+    width: 100%;
+    cursor: pointer;
+    background: rgba(37, 211, 102, 0.2);
+    border: 1px solid rgba(37, 211, 102, 0.5);
+    color: #34d399;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.btn-whatsapp-form:hover {
+    background: #25d366;
+    color: #111827;
+    border-color: #25d366;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+}
+
 .form-submit-status {
     padding: 1rem 1.25rem;
     border-radius: 12px;
