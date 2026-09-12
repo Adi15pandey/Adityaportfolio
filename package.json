@@ -1,7 +1,7 @@
 {
   "name": "aditya-pandey-portfolio",
   "version": "1.0.0",
-  "description": "Professional portfolio website for Aditya Pandey - Full Stack Developer & Mobile App Engineer",
+  "description": "Professional portfolio website for Aditya Pandey - Mobile App Developer (Flutter) & Software Engineer",
   "main": "index.html",
   "scripts": {
     "start": "npx serve .",
@@ -12,10 +12,13 @@
     "portfolio",
     "developer",
     "flutter",
-    "nodejs",
-    "aws",
-    "fullstack",
-    "mobile-app"
+    "dart",
+    "mobile-app",
+    "android",
+    "ios",
+    "bloc",
+    "riverpod",
+    "firebase"
   ],
   "author": "Aditya Pandey",
   "license": "MIT",
@@ -23,5 +26,5 @@
     "type": "git",
     "url": "https://github.com/Adi15pandey/portfolio"
   },
-  "homepage": "https://aditya-pandey-portfolio.vercel.app"
+  "homepage": "https://adityaportfolio-pifj.vercel.app"
 }

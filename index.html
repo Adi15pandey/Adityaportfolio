@@ -3,26 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aditya Pandey - Portfolio</title>
+    <title>Aditya Pandey | Mobile App Developer (Flutter)</title>
+    <meta name="description" content="Portfolio of Aditya Pandey - Mobile App Developer with 3+ years of experience engineering production Flutter applications for Android and iOS across e-commerce, AI, travel, logistics, and business platforms.">
+    <meta name="keywords" content="Aditya Pandey, Flutter Developer, Mobile App Developer, Dart, Android, iOS, Bloc, Riverpod, GetX, Provider, Firebase, Subscart, Yatri Cabs, Been Around, FamChat">
+    <meta name="author" content="Aditya Pandey">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Aditya Pandey | Mobile App Developer (Flutter)">
+    <meta property="og:description" content="3+ years hands-on experience developing production-level Flutter apps for Android & iOS. Check out live apps on Play Store and App Store.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://adityaportfolio-pifj.vercel.app/">
+    
     <link rel="stylesheet" href="styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="#home">Aditya Pandey</a>
+                <a href="#home">Aditya Pandey <span class="logo-role">/ Flutter Dev</span></a>
             </div>
             <div class="nav-menu" id="nav-menu">
                 <a href="#home" class="nav-link">Home</a>
                 <a href="#about" class="nav-link">About</a>
                 <a href="#skills" class="nav-link">Skills</a>
-                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#projects" class="nav-link">Live Apps</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
-            <div class="nav-toggle" id="nav-toggle">
+            <div class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -34,27 +44,40 @@
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="hero-content">
+                <div class="hero-pill-badges">
+                    <span class="pill-badge available-badge">
+                        <span class="pulse-dot"></span> Available for Hire
+                    </span>
+                    <span class="pill-badge tech-badge">
+                        <i class="fas fa-mobile-alt"></i> 3+ Years Experience (Android & iOS)
+                    </span>
+                </div>
                 <h1 class="hero-title">
                     Hi, I'm <span class="highlight">Aditya Pandey</span>
                 </h1>
-                <h2 class="hero-subtitle">Full Stack Developer & Mobile App Engineer</h2>
+                <h2 class="hero-subtitle">Mobile App Developer (Flutter)</h2>
                 <p class="hero-description">
-                    I develop innovative mobile applications and full-stack web solutions using Flutter, Node.js, AWS, and modern technologies. 
-                    Passionate about creating scalable applications with robust backend infrastructure that make a real impact.
+                    3+ years of hands-on experience in developing and maintaining production-level Flutter applications for Android and iOS. 
+                    Specialized in scalable architecture, robust state management (Bloc, Riverpod, GetX, Provider), REST APIs, live tracking, and seamless Play Store & App Store deployments.
                 </p>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Live Apps</a>
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
                 </div>
                 <div class="hero-social">
-                    <a href="https://github.com/Adi15pandey" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/aditya-pandey-3a66a11b6" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:aditya15152424@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                    <a href="https://github.com/Adi15pandey" class="social-link" target="_blank" rel="noopener noreferrer" title="GitHub Profile"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/aditya-pandey-3a66a11b6/" class="social-link" target="_blank" rel="noopener noreferrer" title="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:aditya15152424@gmail.com" class="social-link" title="Email Aditya"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+919450291903" class="social-link" title="Call Aditya"><i class="fas fa-phone"></i></a>
                 </div>
             </div>
             <div class="hero-image">
                 <div class="hero-avatar">
-                    <img src="photo.jpg" alt="Aditya Pandey" class="profile-photo">
+                    <img src="photo.jpg" alt="Aditya Pandey - Flutter Mobile Developer" class="profile-photo">
+                </div>
+                <div class="experience-float-badge">
+                    <span class="exp-number">3+</span>
+                    <span class="exp-text">Years in<br>Flutter</span>
                 </div>
             </div>
         </div>
@@ -67,27 +90,30 @@
             <div class="about-content">
                 <div class="about-text">
                     <p>
-                        I'm a passionate Full Stack Developer with expertise in Flutter, Node.js, AWS, and backend technologies. 
-                        Currently working at SUBSCART as a Software Engineer, I manage 4 interconnected mobile applications (Staff, Driver, Vendor, and Customer apps) 
-                        along with their complete backend infrastructure, creating a comprehensive subscription marketplace ecosystem.
+                        I am a dedicated <strong>Mobile App Developer (Flutter)</strong> with <strong>3+ years of hands-on experience</strong> architecting, engineering, and maintaining production-level applications for both <strong>Android and iOS</strong>.
                     </p>
                     <p>
-                        With experience across multiple companies including ARENESS, EXTRAMARKS, and PAY VEDA, I've integrated 
-                        100+ REST APIs and implemented advanced state management using Provider. I specialize in building 
-                        scalable Flutter applications with clean architecture, widget composition, and robust backend systems.
+                        I have delivered multiple live production applications across dynamic domains including <strong>E-Commerce, AI, Travel & Mobility, Logistics, and Enterprise Business Platforms</strong>. My work spans high-stakes user experiences—from multi-app subscription suites and real-time cab booking with live GPS tracking, to AI-driven messengers and enterprise networks.
+                    </p>
+                    <p>
+                        With a deep commitment to clean code and high performance, I bring expertise across <strong>State Management</strong> (Bloc, Provider, Riverpod, GetX), <strong>REST API & WebSocket Integration</strong>, <strong>Firebase Infrastructure</strong> (Auth, Firestore, Cloud Messaging), <strong>Payment Gateways</strong>, and end-to-end <strong>Google Play Store & Apple App Store Deployment</strong>.
                     </p>
                     <div class="about-stats">
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>6+</h3>
+                            <p>Live Production Apps</p>
+                        </div>
                         <div class="stat">
                             <h3>100+</h3>
                             <p>REST APIs Integrated</p>
                         </div>
                         <div class="stat">
-                            <h3>2+</h3>
-                            <p>Years Experience</p>
-                        </div>
-                        <div class="stat">
-                            <h3>4</h3>
-                            <p>SUBSCART Apps</p>
+                            <h3>2</h3>
+                            <p>Stores (Android & iOS)</p>
                         </div>
                     </div>
                 </div>
@@ -103,10 +129,15 @@
     <!-- Skills Section -->
     <section id="skills" class="skills">
         <div class="container">
-            <h2 class="section-title">Skills & Technologies</h2>
+            <h2 class="section-title">Skills & Expertise</h2>
+            <p class="section-intro">Technologies, frameworks, and tools I use to build scalable production mobile solutions</p>
             <div class="skills-grid">
+                <!-- Mobile Core -->
                 <div class="skill-category">
-                    <h3>Flutter Development</h3>
+                    <div class="category-header">
+                        <i class="fas fa-mobile-screen category-icon"></i>
+                        <h3>Flutter & Mobile Core</h3>
+                    </div>
                     <div class="skill-items">
                         <div class="skill-item">
                             <i class="fas fa-mobile-alt"></i>
@@ -117,104 +148,132 @@
                             <span>Dart</span>
                         </div>
                         <div class="skill-item">
+                            <i class="fab fa-android"></i>
+                            <span>Android</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-apple"></i>
+                            <span>iOS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Responsive UI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- State Management -->
+                <div class="skill-category highlight-category">
+                    <div class="category-header">
+                        <i class="fas fa-cubes category-icon"></i>
+                        <h3>State Management</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-cube"></i>
+                            <span>Bloc</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-water"></i>
+                            <span>Riverpod</span>
+                        </div>
+                        <div class="skill-item">
                             <i class="fas fa-cogs"></i>
                             <span>Provider</span>
                         </div>
                         <div class="skill-item">
-                            <i class="fas fa-layer-group"></i>
-                            <span>Widgets</span>
+                            <i class="fas fa-bolt"></i>
+                            <span>GetX</span>
                         </div>
+                    </div>
+                </div>
+
+                <!-- Real-time & Integrations -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-map-marked-alt category-icon"></i>
+                        <h3>Integrations & Tracking</h3>
+                    </div>
+                    <div class="skill-items">
                         <div class="skill-item">
                             <i class="fas fa-route"></i>
-                            <span>Navigation</span>
+                            <span>Google Maps</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-location-arrow"></i>
+                            <span>Live Tracking</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Payment Gateways</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-plug"></i>
+                            <span>REST APIs (100+)</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-bell"></i>
+                            <span>Push Notifications</span>
                         </div>
                     </div>
                 </div>
+
+                <!-- Firebase & Backend -->
                 <div class="skill-category">
-                    <h3>Backend & Database</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fas fa-leaf"></i>
-                            <span>Spring Boot</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-node-js"></i>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>Room Database</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>MySQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>MongoDB</span>
-                        </div>
+                    <div class="category-header">
+                        <i class="fas fa-fire category-icon"></i>
+                        <h3>Firebase & Cloud</h3>
                     </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Cloud & DevOps</h3>
                     <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-user-shield"></i>
+                            <span>Firebase Auth</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>Firestore</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>FCM</span>
+                        </div>
                         <div class="skill-item">
                             <i class="fab fa-aws"></i>
                             <span>AWS</span>
                         </div>
                         <div class="skill-item">
-                            <i class="fas fa-fire"></i>
-                            <span>Firebase</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-docker"></i>
-                            <span>Docker</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
                         </div>
                     </div>
                 </div>
+
+                <!-- Architecture & Deployment -->
                 <div class="skill-category">
-                    <h3>Flutter Architecture</h3>
+                    <div class="category-header">
+                        <i class="fas fa-sitemap category-icon"></i>
+                        <h3>Architecture & DevOps</h3>
+                    </div>
                     <div class="skill-items">
                         <div class="skill-item">
-                            <i class="fas fa-sitemap"></i>
+                            <i class="fas fa-network-wired"></i>
                             <span>Clean Architecture</span>
                         </div>
                         <div class="skill-item">
                             <i class="fas fa-puzzle-piece"></i>
-                            <span>Widget Composition</span>
+                            <span>Scalable Code</span>
                         </div>
                         <div class="skill-item">
-                            <i class="fas fa-palette"></i>
-                            <span>Theming & UI</span>
+                            <i class="fab fa-google-play"></i>
+                            <span>Play Store</span>
                         </div>
                         <div class="skill-item">
-                            <i class="fas fa-bug"></i>
-                            <span>Testing & Debugging</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>API & Integration</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fas fa-server"></i>
-                            <span>REST APIs</span>
+                            <i class="fab fa-app-store-ios"></i>
+                            <span>App Store</span>
                         </div>
                         <div class="skill-item">
-                            <i class="fas fa-plug"></i>
-                            <span>API Integration</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>State Management</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js-square"></i>
-                            <span>JavaScript</span>
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git / CI/CD</span>
                         </div>
                     </div>
                 </div>
@@ -225,84 +284,274 @@
     <!-- Projects Section -->
     <section id="projects" class="projects">
         <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
+            <h2 class="section-title">Live Production Apps</h2>
+            <p class="section-intro">Explore mobile applications built with Flutter, deployed live on the Google Play Store, Apple App Store, and the Web.</p>
+
+            <!-- Project Filter Controls -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="live-stores">Live on App Stores</button>
+                <button class="filter-btn" data-filter="logistics">E-Commerce & Logistics</button>
+                <button class="filter-btn" data-filter="travel">Travel & Mobility</button>
+                <button class="filter-btn" data-filter="ai-business">AI & Business</button>
+            </div>
+
             <div class="projects-grid">
-                <div class="project-card">
+                <!-- 1. Subscart -->
+                <div class="project-card" data-category="live-stores logistics">
+                    <div class="project-badge-container">
+                        <span class="live-pill"><i class="fas fa-circle live-dot"></i> Live Production</span>
+                        <span class="domain-pill">E-Commerce & Logistics</span>
+                    </div>
                     <div class="project-image">
-                        <i class="fas fa-shopping-bag"></i>
+                        <i class="fas fa-shopping-basket"></i>
                     </div>
                     <div class="project-content">
-                        <h3>SUBSCART - Complete App Suite</h3>
-                        <p>Developed a comprehensive subscription marketplace ecosystem with 4 interconnected mobile applications. Built the Staff App, Driver App, Vendor App, and Customer App using Flutter, managing 4 apps and their backend infrastructure. Implemented features like Reschedule Delivery Slot, Delivery Mode Switch (Pickup/Delivery), and Add Extra Delivery functionality.</p>
+                        <h3>Subscart – Subscription Ecosystem</h3>
+                        <p class="project-summary">
+                            Comprehensive subscription marketplace ecosystem with <strong>4 interconnected mobile apps</strong> (Staff, Driver, Vendor, and Customer) built using Flutter.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Engineered multi-role apps with end-to-end backend integration.</li>
+                            <li>Implemented Reschedule Delivery Slot and Delivery Mode Switch (Pickup/Delivery).</li>
+                            <li>Integrated secure payment gateways and live order status synchronization.</li>
+                        </ul>
                         <div class="project-tech">
                             <span>Flutter</span>
                             <span>Dart</span>
-                            <span>Backend Integration</span>
-                            <span>API Development</span>
+                            <span>Clean Architecture</span>
+                            <span>Payment Gateway</span>
+                            <span>REST APIs</span>
+                            <span>iOS & Android</span>
                         </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Adi15pandey" class="project-link" target="_blank"><i class="fab fa-github"></i> Code</a>
-                            <a href="https://play.google.com/store/apps/details?id=com.subscart.app.subscart" class="project-link" target="_blank"><i class="fab fa-google-play"></i> Play Store</a>
+                        <div class="project-store-actions">
+                            <a href="https://apps.apple.com/in/app/subscart/id6747114862" class="store-btn apple-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-apple"></i>
+                                <span><small>Download on</small>App Store</span>
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=com.subscart.app.subscart" class="store-btn google-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-google-play"></i>
+                                <span><small>Get it on</small>Play Store</span>
+                            </a>
                         </div>
                     </div>
                 </div>
 
-                <div class="project-card">
+                <!-- 2. Been Around -->
+                <div class="project-card" data-category="live-stores travel">
+                    <div class="project-badge-container">
+                        <span class="live-pill"><i class="fas fa-circle live-dot"></i> Live Production</span>
+                        <span class="domain-pill">Travel & Exploration</span>
+                    </div>
                     <div class="project-image">
-                        <i class="fas fa-graduation-cap"></i>
+                        <i class="fas fa-globe-americas"></i>
                     </div>
                     <div class="project-content">
-                        <h3>LMSREC App</h3>
-                        <p>A comprehensive Learning Management System app developed with Flutter and Dart. Features include dashboard management, notice types handling, PDF generation, SMS/WhatsApp updates, and user management. Available on Play Store.</p>
+                        <h3>Been Around – Travel Journal</h3>
+                        <p class="project-summary">
+                            Interactive cross-platform travel tracking and journey discovery application for globetrotters, available on both iOS and Android.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Built responsive cross-platform UI with smooth map-based interactions.</li>
+                            <li>Track visited countries, cities, and landmarks with milestone analytics.</li>
+                            <li>Seamless local caching and cloud sync for offline travel journaling.</li>
+                        </ul>
                         <div class="project-tech">
                             <span>Flutter</span>
                             <span>Dart</span>
-                            <span>API Integration</span>
-                            <span>Firebase</span>
+                            <span>Google Maps</span>
+                            <span>Location Tracking</span>
+                            <span>REST APIs</span>
+                            <span>iOS & Android</span>
                         </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Adi15pandey" class="project-link" target="_blank"><i class="fab fa-github"></i> Code</a>
-                            <a href="#" class="project-link"><i class="fab fa-google-play"></i> Play Store</a>
+                        <div class="project-store-actions">
+                            <a href="https://apps.apple.com/us/app/been-around/id6747937794" class="store-btn apple-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-apple"></i>
+                                <span><small>Download on</small>App Store</span>
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=com.beenthere.app" class="store-btn google-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-google-play"></i>
+                                <span><small>Get it on</small>Play Store</span>
+                            </a>
                         </div>
                     </div>
                 </div>
 
-                <div class="project-card">
+                <!-- 3. Yatri Cabs – Car Rental -->
+                <div class="project-card" data-category="live-stores travel">
+                    <div class="project-badge-container">
+                        <span class="live-pill"><i class="fas fa-circle live-dot"></i> Live Production</span>
+                        <span class="domain-pill">Car Rental & Mobility</span>
+                    </div>
+                    <div class="project-image">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Yatri Cabs – Car Rental App</h3>
+                        <p class="project-summary">
+                            On-demand car rental and outstation cab booking mobile solution built with Flutter for iOS and Android platforms.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Integrated Google Maps API for real-time driver tracking, route computation, and live GPS updates.</li>
+                            <li>Seamless vehicle selection, booking workflow, and instant ride notifications.</li>
+                            <li>Secure payment gateway integration with transparent fare breakdowns.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Google Maps & Live Tracking</span>
+                            <span>Payment Gateway</span>
+                            <span>FCM Notifications</span>
+                            <span>iOS & Android</span>
+                        </div>
+                        <div class="project-store-actions">
+                            <a href="https://apps.apple.com/in/app/yatri-cabs-car-rental-app/id6760964332" class="store-btn apple-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-apple"></i>
+                                <span><small>Download on</small>App Store</span>
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=com.yatricabs.yatricarrental" class="store-btn google-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-google-play"></i>
+                                <span><small>Get it on</small>Play Store</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. FamChat -->
+                <div class="project-card" data-category="live-stores ai-business">
+                    <div class="project-badge-container">
+                        <span class="live-pill"><i class="fas fa-circle live-dot"></i> Live Production</span>
+                        <span class="domain-pill">AI & Communication</span>
+                    </div>
+                    <div class="project-image">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>FamChat – AI Social Messenger</h3>
+                        <p class="project-summary">
+                            Modern mobile communication application combining instant messaging with intelligent AI capabilities, deployed live on the Google Play Store.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Integrated smart AI conversational flows and assistance inside chat rooms.</li>
+                            <li>Real-time message synchronization with Firebase Auth & Cloud Firestore.</li>
+                            <li>High-performance media sharing, push notifications, and ultra-fluid chat UI.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>AI Integration</span>
+                            <span>Firebase (Auth, Firestore)</span>
+                            <span>Push Notifications</span>
+                            <span>Android</span>
+                        </div>
+                        <div class="project-store-actions">
+                            <a href="https://play.google.com/store/apps/details?id=com.digi.famchat" class="store-btn google-btn full-width-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-google-play"></i>
+                                <span><small>Get it on</small>Google Play Store</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. OneConnectify -->
+                <div class="project-card" data-category="ai-business">
+                    <div class="project-badge-container">
+                        <span class="live-pill web-pill"><i class="fas fa-globe"></i> Live Platform</span>
+                        <span class="domain-pill">Business & Networking</span>
+                    </div>
+                    <div class="project-image">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>OneConnectify – Business Platform</h3>
+                        <p class="project-summary">
+                            Enterprise networking and business connectivity platform facilitating streamlined B2B interactions, organizational networking, and workflows.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Designed scalable architecture connecting businesses and professionals.</li>
+                            <li>Engineered responsive interfaces and high-volume REST API integrations.</li>
+                            <li>Optimized performance and cross-device responsiveness.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Flutter / Web</span>
+                            <span>REST APIs</span>
+                            <span>Scalable Architecture</span>
+                            <span>Enterprise Tech</span>
+                            <span>Cloud</span>
+                        </div>
+                        <div class="project-store-actions">
+                            <a href="https://oneconnectify.com/" class="store-btn web-btn full-width-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span><small>Visit Live</small>OneConnectify.com</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. ODR Sandhee -->
+                <div class="project-card" data-category="ai-business">
+                    <div class="project-badge-container">
+                        <span class="live-pill archive-pill"><i class="fas fa-shield-alt"></i> Enterprise App</span>
+                        <span class="domain-pill">LegalTech & Dispute Resolution</span>
+                    </div>
                     <div class="project-image">
                         <i class="fas fa-gavel"></i>
                     </div>
                     <div class="project-content">
                         <h3>ODR Sandhee App</h3>
-                        <p>An Online Dispute Resolution tracking app with scheduled meetings, meeting join functionality, dashboard navigation, and PDF downloads. Supports multiple user roles (Admin, Client, Arbitrator, Respondent) with individual authentication.</p>
+                        <p class="project-summary">
+                            Online Dispute Resolution tracking platform with multi-role access (Admin, Client, Arbitrator, Respondent) and real-time case tracking.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Scheduled hearing management and direct meeting join functionality.</li>
+                            <li>Automated PDF legal document generation and secure role-based auth.</li>
+                        </ul>
                         <div class="project-tech">
                             <span>Flutter</span>
                             <span>Dart</span>
                             <span>Real-time Data</span>
                             <span>API Integration</span>
+                            <span>Role-based Auth</span>
                         </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Adi15pandey" class="project-link" target="_blank"><i class="fab fa-github"></i> Code</a>
-                            <a href="#" class="project-link"><i class="fab fa-google-play"></i> Play Store</a>
+                        <div class="project-store-actions">
+                            <a href="https://github.com/Adi15pandey" class="store-btn code-btn full-width-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                                <span><small>Explore Code</small>GitHub Repository</span>
+                            </a>
                         </div>
                     </div>
                 </div>
 
-                <div class="project-card">
+                <!-- 7. LMSREC App -->
+                <div class="project-card" data-category="ai-business">
+                    <div class="project-badge-container">
+                        <span class="live-pill archive-pill"><i class="fas fa-graduation-cap"></i> EdTech App</span>
+                        <span class="domain-pill">Learning Management</span>
+                    </div>
                     <div class="project-image">
-                        <i class="fas fa-truck"></i>
+                        <i class="fas fa-graduation-cap"></i>
                     </div>
                     <div class="project-content">
-                        <h3>Rectrack App</h3>
-                        <p>A consignment tracking application for monitoring delivery status and payment tracking with real-time updates. Features include consignment number tracking, payment status monitoring, and user-friendly interface across multiple devices.</p>
+                        <h3>LMSREC App</h3>
+                        <p class="project-summary">
+                            Comprehensive Learning Management System mobile app featuring interactive dashboards, notice alerts, and automated updates.
+                        </p>
+                        <ul class="project-bullets">
+                            <li>Dashboard management, PDF report generation, and SMS/WhatsApp notifications.</li>
+                            <li>Clean UI layout with role-based user management for educational institutions.</li>
+                        </ul>
                         <div class="project-tech">
                             <span>Flutter</span>
                             <span>Dart</span>
-                            <span>Real-time Updates</span>
                             <span>API Integration</span>
+                            <span>Firebase</span>
+                            <span>PDF Engine</span>
                         </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Adi15pandey" class="project-link" target="_blank"><i class="fab fa-github"></i> Code</a>
-                            <a href="#" class="project-link"><i class="fab fa-google-play"></i> Play Store</a>
+                        <div class="project-store-actions">
+                            <a href="https://github.com/Adi15pandey" class="store-btn code-btn full-width-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i>
+                                <span><small>Explore Code</small>GitHub Repository</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -316,37 +565,121 @@
             <h2 class="section-title">Get In Touch</h2>
             <div class="contact-content">
                 <div class="contact-info">
-                    <h3>Let's work together!</h3>
-                    <p>I'm always interested in new opportunities and exciting projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    <h3>Let's build something remarkable!</h3>
+                    <p>
+                        I'm actively open to full-time Mobile App Developer (Flutter) positions and challenging engineering opportunities. 
+                        Whether you want to discuss an application, review my code, or invite me for an interview, I look forward to connecting!
+                    </p>
                     <div class="contact-details">
                         <div class="contact-item">
                             <i class="fas fa-envelope"></i>
-                            <span>aditya15152424@gmail.com</span>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:aditya15152424@gmail.com" class="contact-value">aditya15152424@gmail.com</a>
+                            </div>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-phone"></i>
-                            <span>+91 9450291903</span>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+919450291903" class="contact-value">+91 9450291903</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <span class="contact-label">WhatsApp</span>
+                                <a href="https://wa.me/919450291903?text=Hi%20Aditya,%20I%20saw%20your%20Flutter%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity/project." target="_blank" rel="noopener noreferrer" class="contact-value">+91 9450291903 (Instant Chat)</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin-in"></i>
+                            <div>
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/aditya-pandey-3a66a11b6/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/aditya-pandey</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/Adi15pandey" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/Adi15pandey</a>
+                            </div>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-map-marker-alt"></i>
-                            <span>Delhi, India</span>
+                            <div>
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Delhi, India (Open to Remote & Relocation)</span>
+                            </div>
                         </div>
                     </div>
+                    <a href="https://wa.me/919450291903?text=Hi%20Aditya,%20I%20am%20interested%20in%20discussing%20a%20Flutter%20Mobile%20App%20project%20or%20job%20opportunity." class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i> Instant Chat on WhatsApp
+                    </a>
                 </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <form class="contact-form" id="contact-form" action="https://formsubmit.co/aditya15152424@gmail.com" method="POST">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_subject" value="New Requirement / Inquiry from Portfolio">
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Your Name / Company *</label>
+                            <input type="text" id="name" name="name" placeholder="e.g. Sarah Connor / Acme Corp" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Your Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="e.g. sarah@example.com" required>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone / WhatsApp (Optional)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="e.g. +1 555-0199 or +91...">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="inquiry-type">Inquiry Type *</label>
+                            <select id="inquiry-type" name="inquiry_type" required>
+                                <option value="Full-time Flutter Mobile Developer Role">Full-time Flutter Developer Role</option>
+                                <option value="Mobile App Development (Android & iOS)">Mobile App Project (Android & iOS)</option>
+                                <option value="Contract / Freelance Project">Contract / Freelance Project</option>
+                                <option value="App Redesign / Bug Fixing / Maintenance">App Redesign / Maintenance</option>
+                                <option value="Consulting & Technical Architecture">Consulting & Architecture</option>
+                                <option value="General Inquiry / Other">General Inquiry</option>
+                            </select>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="budget">Project Budget / Role Type</label>
+                            <select id="budget" name="budget">
+                                <option value="Full-time Employment (Competitive Salary)">Full-time Employment (Salary)</option>
+                                <option value="< $1,000 USD (Small Milestone / Bug Fix)">< $1,000 USD (Small Project)</option>
+                                <option value="$1,000 - $3,000 USD (Medium Application)">$1,000 - $3,000 USD</option>
+                                <option value="$3,000 - $10,000+ USD (Full Production App)">$3,000 - $10,000+ USD</option>
+                                <option value="Flexible / To be discussed">Flexible / To be discussed</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="subject">Subject Line *</label>
+                            <input type="text" id="subject" name="subject" placeholder="e.g. Mobile Developer Position or App Scope" required>
+                        </div>
                     </div>
+
                     <div class="form-group">
-                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <label class="form-label" for="message">Project Requirements / Role Description *</label>
+                        <textarea id="message" name="message" placeholder="Please describe your requirements, key features, target platforms (iOS/Android), timeline, or job description so Aditya can review your exact needs..." rows="5" required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+
+                    <button type="submit" class="btn btn-primary btn-submit-full" id="contact-submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send Requirements to Aditya
+                    </button>
+
+                    <div id="form-status" class="form-submit-status"></div>
                 </form>
             </div>
         </div>
@@ -356,11 +689,11 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p>&copy; 2024 Aditya Pandey. All rights reserved.</p>
+                <p>&copy; 2026 Aditya Pandey. Built for Flutter & Mobile App Excellence.</p>
                 <div class="footer-social">
-                    <a href="https://github.com/Adi15pandey" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/aditya-pandey-3a66a11b6" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="mailto:aditya15152424@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                    <a href="https://github.com/Adi15pandey" class="social-link" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/aditya-pandey-3a66a11b6/" class="social-link" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:aditya15152424@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
         </div>
@@ -369,4 +702,3 @@
     <script src="script.js"></script>
 </body>
 </html>
-image.png
